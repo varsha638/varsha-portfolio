@@ -1,16 +1,116 @@
-# React + Vite
+# 💼 Angelin Varsha Roy - Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive personal portfolio built with **React.js** to showcase my professional experience, technical skills, and projects.
 
-Currently, two official plugins are available:
+## 🌐 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🔗 https://your-vercel-url.vercel.app
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🚀 About
 
-## Expanding the ESLint configuration
+I am a **Software Developer** with **2.3 years of experience** building responsive and user-friendly web applications using modern frontend technologies.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+This portfolio highlights:
+
+- Professional Experience
+- Featured Projects
+- Technical Skills
+- Certifications
+- Contact Information
+
+---
+
+## 🛠️ Built With
+
+- React.js
+- JavaScript (ES6+)
+- HTML5
+- CSS3
+- React Icons
+- Vite
+
+---
+
+## ✨ Features
+
+- Responsive Design
+- Modern UI
+- Professional Experience Timeline
+- Project Showcase
+- Technical Skills
+- Certifications
+- Resume Download
+- Contact Section
+
+---
+
+## 📂 Featured Projects
+
+### Smart HR Dashboard
+- React.js
+- Node.js
+- Express.js
+- MySQL
+
+### Medical Dashboard System
+- React.js
+- Node.js
+- PostgreSQL
+- Prisma
+
+### Calories Burnt Prediction
+- Python
+- FastAPI
+- Streamlit
+
+---
+
+## 📬 Contact
+
+📧 Email: **royvarsha60@gmail.com**
+
+💼 LinkedIn:
+https://www.linkedin.com/in/angelin-varsha-roy-r-662394218/
+
+🐙 GitHub:
+https://github.com/varsha638
+
+---
+
+## ⚙️ Installation
+
+Clone the repository
+
+```bash
+git clone https://github.com/varsha638/varsha-portfolio.git
+```
+
+Install dependencies
+
+```bash
+npm install
+```
+
+Run locally
+
+```bash
+npm run dev
+```
+
+Build
+
+```bash
+npm run build
+```
+
+---
+
+## 👩‍💻 Author
+
+**Angelin Varsha Roy**
+
+Software Developer | Frontend Developer
+
+React.js • JavaScript • HTML5 • CSS3
