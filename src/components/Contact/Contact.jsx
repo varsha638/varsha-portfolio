@@ -84,7 +84,7 @@ function Contact() {
 
       {/* Resume */}
       <a
-        href="/Angelin Varsha_Resume.pdf"
+        href="/Angelin_Varsha_Roy_Software_Engineer_Resume.pdf"
         download
         className="resume-btn"
       >

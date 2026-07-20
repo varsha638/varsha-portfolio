@@ -30,14 +30,11 @@
   height: 58px;
   border-radius: 16px;
   background: rgba(37, 99, 235, 0.12);
-
   display: flex;
   justify-content: center;
   align-items: center;
-
   color: var(--primary);
   font-size: 1.5rem;
-
   margin-bottom: 20px;
 }
 
