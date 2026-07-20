@@ -15,9 +15,7 @@ function Contact() {
       <h2>Let's Connect</h2>
 
       <p className="contact-text">
-        I'm currently open to <strong>Software Developer</strong> and{" "}
-        <strong>Frontend Developer</strong> opportunities. If you have a role,
-        project, or collaboration in mind, I'd love to hear from you.
+       I'm actively seeking Software Engineer, Full Stack Developer, and Frontend Developer opportunities. Feel free to reach out for full-time roles, collaborations, or exciting development projects.
       </p>
 
       <div className="contact-grid">

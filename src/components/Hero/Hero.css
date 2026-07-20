@@ -17,8 +17,8 @@
 
 .hero-tag {
   display: inline-block;
-  color: var(--primary);
-  font-weight: 600;
+  color: rgb(204, 193, 193);
+  font-weight: 400;
   font-size: 0.95rem;
   margin-bottom: 18px;
   letter-spacing: 1px;

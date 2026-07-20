@@ -75,20 +75,16 @@ function Experience() {
 
           <ul>
             <li>
-              Built reusable React components for enterprise healthcare
-              workflow applications.
+              Developed responsive and reusable UI components using React.js, JavaScript, HTML5, and CSS3 for enterprise diagnostic workflow applications.
             </li>
             <li>
-              Integrated REST APIs for dynamic data rendering and seamless
-              frontend interaction.
+              Built reusable React.js components, improving maintainability and reducing code duplication.
             </li>
             <li>
-              Worked with React.js, JavaScript, HTML5, CSS3, and basic Node.js
-              functionality.
+             Integrated REST APIs to display dynamic application data and improve responsiveness.
             </li>
             <li>
-              Collaborated with backend developers and QA teams in Agile Scrum
-              sprints.
+              Resolved UI and API issues through debugging, root cause analysis, and collaboration with Agile teams using Git.
             </li>
             <li>
               Used Git and Jira for version control and sprint management.

@@ -12,18 +12,21 @@ function About() {
       <div className="about-content">
         <p className="section-subtitle">About Me</p>
 
-        <h2>Building responsive web applications with React and JavaScript.</h2>
+        <h2>Building scalable web applications with React.js and modern JavaScript.</h2>
 
         <p>
-          I'm a Frontend Developer with <strong>2.3 years of experience</strong>{" "}
-          building responsive web applications using React.js, JavaScript,
-          HTML5, and CSS3.
+          I'm a <strong>Software Engineer</strong> with <strong>2+ years of experience</strong> at
+          Tech Mahindra, contributing to enterprise healthcare applications for
+          Roche Diagnostics. My expertise includes React.js, JavaScript (ES6+),
+          Node.js, Express.js, HTML5, CSS3, REST API integration, and MySQL.
         </p>
 
         <p>
-          I enjoy creating intuitive user interfaces, solving real-world
-          problems through code, and writing clean, reusable, and maintainable
-          frontend code.
+          I enjoy building responsive and reusable user interfaces, integrating
+          APIs, solving real-world problems, and writing clean, maintainable
+          code. I am passionate about developing scalable, high-performance web
+          applications while continuously expanding my full-stack development
+          expertise.
         </p>
 
         <div className="education">
@@ -33,9 +36,9 @@ function About() {
             <FaGraduationCap />
 
             <div>
-              <h4>B.Tech Information Technology</h4>
+              <h4>B.Tech – Information Technology</h4>
               <p>St. Joseph's College of Engineering, Chennai</p>
-              <span>CGPA : 8.58</span>
+              <span>CGPA: 8.58 (2019 – 2023)</span>
             </div>
           </div>
         </div>

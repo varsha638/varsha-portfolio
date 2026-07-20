@@ -6,7 +6,7 @@ function Hero() {
     <section className="hero" id="home">
       <div className="hero-content">
         <p className="hero-tag">
-          Software Developer | Frontend Developer | React.js
+          Software Engineer | React.js | Full Stack Developer 
         </p>
 
         <h1>
@@ -14,10 +14,9 @@ function Hero() {
         </h1>
 
         <p className="hero-description">
-          Software Developer with <strong>2.3 years of experience</strong> building
-          responsive, user-friendly web applications using React.js,
-          JavaScript, HTML5, CSS3, REST APIs, and modern frontend
-          technologies.
+          Software Engineer with 2+ years of experience building enterprise web applications for Roche Diagnostics. 
+          Experienced in JavaScript (ES6+), React.js, Node.js, Express.js, HTML5, CSS3, REST API integration, and MySQL. 
+          Passionate about building responsive, scalable, and high-performance web applications.
         </p>
 
         <div className="hero-buttons">
@@ -73,7 +72,7 @@ function Hero() {
         <div className="snapshot-list">
           <div>
             <span>Experience</span>
-            <strong>2.3 Years</strong>
+            <strong>2+ Years</strong>
           </div>
 
           <div>
@@ -81,25 +80,27 @@ function Hero() {
             <strong>Tech Mahindra</strong>
           </div>
 
-          <div>
-            <span>Client</span>
-            <strong>Roche Diagnostics</strong>
-          </div>
+          
 
           <div>
-            <span>Stack</span>
-            <strong>React.js • JavaScript</strong>
+            <span>Core Stack</span>
+            <strong>React.js • Node.js</strong>
           </div>
 
           <div>
             <span>Location</span>
             <strong>Chennai, India</strong>
           </div>
-        </div>
+        
 
+         <div>
+            <span>Availability</span>
+            <strong>Immediate Joiner</strong>
+          </div>
+          </div>
         <p className="availability">
           <span></span>
-          Available for Software Developer roles
+          Available for Software Engineer roles
         </p>
       </div>
 
